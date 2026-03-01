@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="src/output.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="css/page2.css" />
+    <link rel="stylesheet" href="css/page3.css" />
+    <link rel="stylesheet" href="css/page4.css" />
+  </head>
+  <body>
+    <main>
+      <div class="calc-btn">
+        <h1>Indi hesablayın</h1>
+        <div id="my-section" class="all-btn">
+          <button class="pageAll" id="btn-kredit">Kredit</button>
+          <button class="pageAll" id="btn-deposit">Depozit</button>
+          <button class="pageAll" id="btn-avtomobil">Avtomobil krediti</button>
+          <button class="pageAll" id="btn-ipoteka">Ipoteka</button>
+        </div>
+      </div>
+      <section id="kredit" class="allTabs">
+        <div class="container flex items-center justify-between">
+          <div class="w-1/3 m-24">
+            <div class="">
+              <div
+                id="secilmisMebleg"
+                class="flex items-center justify-between"
+              >
+                <label for="mebleg">Məbləğ</label>
+                <div><span>25000</span> ₼</div>
+              </div>
+              <input
+                id="mebleg"
+                type="range"
+                min="300"
+                max="50000"
+                class="w-full cursor-pointer"
+              />
+              <div class="list-none flex items-center justify-between">
+                <li>300 ₼</li>
+                <li>50000 ₼</li>
+              </div>
+            </div>
+            <div class="">
+              <div id="secilmisAy" class="flex items-center justify-between">
+                <label for="vaxt">Müddət</label>
+                <div>0<span>ay</span></div>
+              </div>
+              <input
+                id="vaxt"
+                type="range"
+                min="3"
+                max="59"
+                class="w-full cursor-pointer"
+              />
+              <div class="list-none flex items-center justify-between">
+                <li>3 ay</li>
+                <li>59 ay</li>
+              </div>
+            </div>
+            <div class="">
+              <div id="secilmisFaiz" class="flex items-center justify-between">
+                <label for="faiz">Faiz dərəcəsi</label>
+                <div>10.9 <span>%</span></div>
+              </div>
+              <input
+                id="faiz"
+                type="range"
+                min="10.9"
+                max="37.7"
+                class="w-full cursor-pointer"
+              />
+              <div class="list-none flex items-center justify-between">
+                <li>10.9 %</li>
+                <li>37.7 %</li>
+              </div>
+            </div>
+          </div>
+          <div
+            class="card-blue py-12 bg-blue-600 hover:bg-blue-700 shadow-md w-full max-w-sm rounded-lg overflow-hidden mx-auto mt-4"
+          >
+            <div class="text-center">
+              <div id="ntc">
+                <h3 class="text-xl text-white">Aylıq kredit ödənişi</h3>
+                <div class="mt-2 text-4xl text-white leading-relaxed">6000</div>
+              </div>
+              <button
+                type="button"
+                class="py-4 px-12 mt-2 rounded-md text-black text-sm font-medium tracking-wider bg-white border border-gray-200 border-none outline-none cursor-pointer"
+              >
+                Davam et
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="deposit" class="allTabs hidden">
+        <div class="container flex items-center justify-between">
+          <div class="w-1/3 m-24">
+            <div
+              class="flex items-center justify-between gap-2 flex-row my-2 btn_main2"
+            >
+              <div class="btn-p2-all">
+                <button id="btnMonth" class="btn-p2 deposit-time-btn active">
+                  Hər ay
+                </button>
+                <button id="btnYear" class="btn-p2 deposit-time-btn">
+                  Hər il
+                </button>
+              </div>
+              <div class="btn-p2-all">
+                <button id="btnAZN" class="btn-p2 deposit-valyuta-btn active">
+                  AZN
+                </button>
+                <button id="btnUSD" class="btn-p2 deposit-valyuta-btn">
+                  USD
+                </button>
+              </div>
+            </div>
+            <div class="dep-price car-style">
+              <div id="dep-price" class="flex items-center justify-between">
+                <label for="price">Məbləğ</label>
+                <div class="car-action price-display">
+                  10000<span class="valyuta-symbol">₼</span>
+                </div>
+              </div>
+              <input
+                id="price"
+                type="range"
+                min="300"
+                max="3000000"
+                class="w-full cursor-pointer"
+              />
+              <div class="list-none flex items-center justify-between">
+                <li>300 <span class="valyuta-symbol">₼</span></li>
+                <li>3000000 <span class="valyuta-symbol">₼</span></li>
+              </div>
+            </div>
+            <div class="deposit">
+              <h4>Müddət</h4>
+              <div class="deposit-time-container"></div>
+            </div>
+          </div>
+          <div class="car-right card-blue hidden">
+            <div class="c-r">
+              <h2>Ümumi qazanc</h2>
+              <div id="ntc3">
+                <span class="valyuta-symbol price-umumi">₼</span>
+              </div>
+              <hr />
+            </div>
+            <div class="car-r-main">
+              <div class="car-r-m">
+                <h4>Hər ay ödənilən faiz</h4>
+                <span class="faiz-aylig"
+                  >66.67 <span class="valyuta-symbol">₼</span></span
+                >
+              </div>
+              <div class="car-r-m">
+                <h4>Faiz dərəcəsi</h4>
+                <span class="faiz-derece">8 %</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="avtomobil" class="allTabs hidden">
+        <div class="container flex items-center justify-between">
+          <div class="w-1/3 m-24">
+            <div
+              class="flex items-center justify-baseline gap-2 flex-row my-2 btn_main3"
+            >
+              <button id="elektrik" class="btn-p3 car-type-btn">
+                Elektrik
+              </button>
+              <button id="hibrid" class="btn-p3 car-type-btn">Hibrid</button>
+              <button id="diger" class="btn-p3 car-type-btn">Digər</button>
+            </div>
+            <div class="car-price car-style">
+              <div id="car-price" class="flex items-center justify-between">
+                <label for="price">Avtomobilin qiyməti</label>
+                <div class="car-action">
+                  <span class="input-price-display">50000</span>
+                </div>
+              </div>
+              <input
+                id="price"
+                type="range"
+                min="300"
+                max="500000"
+                class="w-full cursor-pointer input-price"
+              />
+              <div class="list-none flex items-center justify-between">
+                <li>300 ₼</li>
+                <li>500000 ₼</li>
+              </div>
+            </div>
+            <div class="car-percent car-style">
+              <div id="car-percent" class="flex items-center justify-between">
+                <label for="percent">İlkin ödəniş faizi</label>
+                <div class="car-action">
+                  <span class="input-percent-display"></span>
+                </div>
+              </div>
+              <input
+                id="percent"
+                type="range"
+                min="40"
+                max="90"
+                class="w-full cursor-pointer input-percent"
+              />
+              <div class="list-none flex items-center justify-between">
+                <li>40 %</li>
+                <li>90 %</li>
+              </div>
+            </div>
+            <div class="car-date car-style">
+              <div id="car-date" class="flex items-center justify-between">
+                <label for="date">Kredit müddəti</label>
+                <div class="car-action">
+                  <span class="input-date-display"></span>
+                </div>
+              </div>
+              <input
+                id="date"
+                type="range"
+                min="3"
+                max="60"
+                class="w-full cursor-pointer input-date"
+              />
+              <div class="list-none flex items-center justify-between">
+                <li>3 ay</li>
+                <li>60 ay</li>
+              </div>
+            </div>
+          </div>
+          <div class="car-right card-blue hidden">
+            <div class="c-r">
+              <h2>Aylıq kredit ödənişi</h2>
+              <div id="ntc3" class="value-pay">1454.6 ₼</div>
+              <hr />
+            </div>
+            <div class="car-r-main">
+              <div class="car-r-m">
+                <h4>Kredit məbləği</h4>
+                <span class="amount-pay">30000 ₼</span>
+              </div>
+              <div class="car-r-m">
+                <h4>İllik faiz dərəcəsi</h4>
+                <span class="faiz-pay">15 %</span>
+              </div>
+              <div class="car-r-m">
+                <h4>Komissiya (0.5%, min 20 AZN)</h4>
+                <span class="kom-pay">1500 ₼</span>
+              </div>
+              <div class="car-r-m">
+                <h4>Ümumi ödəniş</h4>
+                <span class="total-pay">34910.4 ₼</span>
+              </div>
+            </div>
+            <button class="r-btn">Davam et</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="ipoteka" class="allTabs hidden">
+        <div class="container flex items-center justify-between">
+          <div class="w-1/3 m-24">
+            <div class="ip-credit">
+              <div
+                id="ip-credit"
+                class="flex items-center justify-between ip-style"
+              >
+                <label for="credit">Kredit məbləği</label>
+                <div class="credit-action">
+                  <span class="ipDisplay">100000 </span>₼
+                </div>
+              </div>
+              <input
+                id="credit"
+                type="range"
+                min="300"
+                max="500000"
+                class="w-full cursor-pointer ipoPrice"
+              />
+              <div class="list-none flex items-center justify-between ip-style">
+                <li>1 ₼</li>
+                <li>500000 ₼</li>
+              </div>
+            </div>
+            <div class="ip-date">
+              <div
+                id="ip-date"
+                class="flex items-center justify-between ip-style"
+              >
+                <label for="date">Müddət</label>
+                <div class="date-action">
+                  <span class="ipoDateDisplay">12 </span>il
+                </div>
+              </div>
+              <input
+                id="date"
+                type="range"
+                min="1"
+                max="25"
+                class="w-full cursor-pointer ipoDate"
+              />
+              <div class="list-none flex items-center justify-between ip-style">
+                <li>1 il</li>
+                <li>25 il</li>
+              </div>
+            </div>
+            <div class="ip-per">
+              <h4 class="ip-style">İllik faiz dərəcəsi</h4>
+              <div class="year-credit">
+                <button id="7" class="faizBtn">7 %</button>
+                <button id="4" class="faizBtn">4 %</button>
+                <button id="8" class="faizBtn">8 %</button>
+                <button id="11" class="faizBtn">11 %</button>
+                <button id="12" class="faizBtn">12 %</button>
+                <button id="13" class="faizBtn">13 %</button>
+              </div>
+            </div>
+          </div>
+          <div class="ip-right card-blue hidden">
+            <div class="i-r">
+              <h2>Aylıq kredit ödənişi</h2>
+              <div id="ntc4" class="ipValue">1454.6 ₼</div>
+              <hr />
+            </div>
+            <div class="ip-r-main">
+              <div class="ip-r-m">
+                <h4>Kredit məbləği</h4>
+                <span class="ipprice">30000 ₼</span>
+              </div>
+              <div class="ip-r-m">
+                <h4>İllik faiz dərəcəsi</h4>
+                <span class="ipfaiz">15 %</span>
+              </div>
+            </div>
+            <button class="ip-r-btn">Davam et</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/App.js"></script>
+  </body>
+</html>

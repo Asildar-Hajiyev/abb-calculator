@@ -1,0 +1,61 @@
+#car-price{}
+.car-price{
+    margin: 20px 0 10px 0;
+}
+#car-percent{}
+.car-percent{
+    margin:10px 0 10px 0;
+}
+#car-date{}
+.car-date{
+    margin:10px 0 20px 0;
+}
+.car-style{
+    color: #797D82;
+    font-size: smaller;
+}
+.car-right{
+    border-radius: 8px;
+    background-color: #0065EC;
+    color: white;
+    width: 330px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+   
+}
+.car-r-main{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap; 
+  margin: 20px 0;
+}
+.car-r-main h4{
+    color: #9AAAEC;
+    font-size: .7em;
+}
+.car-r-m{
+    width: 120px;
+}
+.c-r{
+    width: 280px;
+    margin-bottom: 10px;
+    padding: 20px 0;
+    text-align: center;
+}
+#ntc3{
+    font-size: 2em;
+}
+.r-btn{
+    border-radius: 8px;
+    background: white;
+    color: black;
+    padding: 8px 12px;
+    width: 220px;
+    cursor: pointer;
+}
+
+

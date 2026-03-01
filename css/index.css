@@ -1,0 +1,73 @@
+.btn {
+  padding: 8px 16px;
+  margin: 0 12px;
+  border-radius: 8px;
+  background: white;
+  color: #797DA2;
+  cursor: pointer;
+  transition: 0.3s;
+}
+h1{
+    font-size: 3em;
+}
+.pageAll{
+    padding: 6px 8px;
+}
+.btn .btn_active {
+  background: black;
+  color: white;
+}
+.all-btn{
+    margin-top: 10px;
+}
+.calc-btn{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    margin-top: 50px;
+    
+}
+.btn-p3.active{
+    border: 1px solid gray;
+    border-radius: 8px;
+    padding: 2px 4px;
+    background-color: #fff;
+    color: black;
+}
+.btn-p3{
+    border-radius: 8px;
+    padding: 6px 8px;
+    cursor: pointer;
+    color: #797D82;
+}
+.btn_main3{
+      background-color: #F5F5F6;
+      width: 200px;
+      border-radius: 8px;
+      margin:0 0 20px 0;
+}
+
+/* .hidden-section {
+  display: none;
+} */
+
+
+
+.btn {
+  border: none;
+  outline: none;
+  padding: 10px 16px;
+  background-color: #f1f1f1;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Style the active class, and buttons on mouse-over */
+.active, .btn:hover {
+  background-color: black;
+  color: white;
+  
+    padding: 6px 8px;
+    border-radius: 8px;
+}

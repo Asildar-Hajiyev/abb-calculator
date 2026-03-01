@@ -1,0 +1,78 @@
+.ip-right{ 
+     border-radius: 8px;
+    background-color: #0065EC;
+    color: white;
+    width: 330px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.i-r{
+     width: 280px;
+    margin-bottom: 10px;
+    padding: 20px 0;
+    text-align: center;
+}
+.ntc4{
+     font-size: 2em;
+}
+.ip-r-main{
+     display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap; 
+  margin: 20px 0;
+}
+.ip-r-m{
+       width: 120px;
+}
+.ip-r-btn{
+    border-radius: 8px;
+    background: white;
+    color: black;
+    padding: 8px 12px;
+    width: 220px;
+    cursor: pointer;
+}
+.ip-r-main h4{
+    color: #9AAAEC;
+    font-size: .7em;
+}
+
+#page4{}
+.ip-credit{
+    margin: 20px 0 10px 0;
+}
+#ip-credit{}
+#credit{}
+.credit-action{
+    color: black;
+}
+.ip-date{
+     margin:10px 0 10px 0;
+}
+#ip-date{}
+.date-action{
+    color: black;
+}
+.date{}
+.year-credit{
+    margin:10px 0 20px 0;   
+}
+.btn-yc{
+    border-radius: 50%;
+    background: #f5f5f6c3;border: 1px solid black;
+    
+}
+.faizBtn{
+    
+    padding: 6px 8px;  border-radius: 50%;
+}
+.ip-style{
+    color: #797D82;
+    font-size: smaller;
+}
+.ip-per{}
+
